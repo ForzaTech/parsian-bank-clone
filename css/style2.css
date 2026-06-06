@@ -1,0 +1,19 @@
+.column{
+
+    position:relative;
+
+}
+
+.column1{
+
+    position:absolute;
+    z-index:2;
+
+}
+
+.column2{
+
+    position:sticky;
+    display:block;
+
+}
